@@ -1,0 +1,4 @@
+   credentials.json
+   scraper.log
+   __pycache__/
+   *.pyc
